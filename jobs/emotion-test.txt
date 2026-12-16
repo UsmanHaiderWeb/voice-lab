@@ -1,0 +1,6 @@
+ref: none, refs/af_heart.wav
+seed: 7
+[hype] Two thousand words. One click. Done! But wait. Where did it just go?
+[calm] Two thousand words. One click. Done! But wait. Where did it just go?
+[urgent] Two thousand words. One click. Done! But wait. Where did it just go?
+[sad] Two thousand words. One click. Done! But wait. Where did it just go?
