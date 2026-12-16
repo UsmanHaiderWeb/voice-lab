@@ -2,7 +2,7 @@ name: render
 on:
   push:
     branches: [lab]
-    paths: ['jobs/**', 'render.py', '.github/workflows/render.yml']
+    paths: ['jobs/**', 'align/**', 'render.py', 'align.py', '.github/workflows/render.yml']
   workflow_dispatch:
 jobs:
   render:
@@ -18,13 +18,19 @@ jobs:
           path: |
             ~/.cache/pip
             ~/.cache/huggingface
-          key: chatterbox-v1-${{ runner.os }}
+            ~/.cache/torch
+          key: chatterbox-v2-${{ runner.os }}
+          restore-keys: chatterbox-
       - name: Install
         run: |
           pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install chatterbox-tts
       - name: Render
         run: python render.py jobs out
+      - name: Align
+        run: |
+          mkdir -p out
+          for a in align/*.wav; do [ -f "$a" ] || continue; python align.py "$a" "${a%.wav}.json" "out/$(basename "${a%.wav}")_words.json"; done
       - uses: actions/upload-artifact@v4
         with:
           name: audio

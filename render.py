@@ -1,6 +1,7 @@
 import sys, os, re, glob, time, json
 import torch, torchaudio as ta
 from chatterbox.tts import ChatterboxTTS
+from align import align_words
 
 MOODS = {
     'neutral': dict(exaggeration=0.5, cfg_weight=0.5, temperature=0.8),
@@ -74,7 +75,10 @@ for job in sorted(glob.glob(os.path.join(src, '*.txt'))):
             f = os.path.join(out, f'{name}_{idx:02d}_{mood}_{rtag}.wav')
             ta.save(f, wav, model.sr)
             took = time.time() - t1
-            timing.append(dict(i=idx, start=round(pos, 3), dur=round(dur, 3), mood=mood, text=text))
+            entry = dict(i=idx, start=round(pos, 3), dur=round(dur, 3), mood=mood, text=text)
+            if meta.get('words', 'yes') == 'yes':
+                entry['words'] = [dict(w=x['w'], start=round(pos + x['start'], 3), end=round(pos + x['end'], 3)) for x in align_words(wav, model.sr, text)]
+            timing.append(entry)
             full += [wav, torch.zeros(1, int(gap * model.sr))]; pos += dur + gap
             report.append(dict(file=os.path.basename(f), mood=mood, ref=rtag, text=text, opts=opts, audio_s=round(dur, 2), render_s=round(took, 1)))
             print(f'{os.path.basename(f)}  audio {dur:.1f}s  render {took:.1f}s', flush=True)

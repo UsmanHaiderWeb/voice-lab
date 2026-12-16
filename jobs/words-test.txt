@@ -1,0 +1,16 @@
+ref: refs/af_heart.wav
+seed: 11
+full: yes
+gap: 0.12
+beat: 0.28
+[hype] Stop scrolling.
+[serious] This one habit is costing you hours every week.
+|
+[calm] You open your inbox first thing.
+[urgent] Fifty emails. Ten fires. No plan!
+|
+[sad] By noon, the real work hasn't started.
+|
+[hype] So flip it!
+[confident] Deep work first. Inbox at eleven.
+[calm] Try it for a week.
