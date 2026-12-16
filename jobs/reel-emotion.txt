@@ -1,0 +1,39 @@
+ref: refs/af_heart.wav
+seed: 11
+full: yes
+gap: 0.12
+beat: 0.28
+[hype] Control. V.
+[serious] The most dangerous shortcut on your keyboard.
+|
+[calm] You've got a draft. A tender bid.
+[calm] Prices. Partner names. Staff CVs.
+[urgent] Due at five!
+|
+[hype] So you paste it into an AI chat.
+[hype] Two thousand words. One click.
+[hype exaggeration=1.3] Done!
+|
+[serious] But wait.
+[urgent] Where did it just go?
+|
+[serious] AI tools process whatever you give them.
+[urgent] Stored by the provider.
+[urgent] Saved in your history.
+[urgent exaggeration=1.0] Seen by people who should never see it!
+|
+[serious] Client data. Passwords. Contracts. Secret plans.
+[urgent] That's all sensitive!
+|
+[sad] One leak?
+[sad] Fines. Lost trust. And a bill in the millions.
+|
+[hype] So here's the rule!
+[confident] Approved tools only.
+[confident] Strip the names.
+[serious] Never paste passwords, PINs, or customer records.
+[urgent] And if something slips?
+[hype exaggeration=1.2] Report it. Fast!
+|
+[calm] Think before you paste.
+[confident] Built by Oosmaan Haider.

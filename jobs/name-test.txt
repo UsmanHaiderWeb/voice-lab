@@ -1,0 +1,7 @@
+ref: refs/af_heart.wav
+seed: 11
+[confident] Built by Usman Haider.
+[confident] Built by Oosmaan Haider.
+[confident] Built by Oosmaan Hayder.
+[confident] Built by Ooss-maan Heh-der.
+[confident] Built by Usmaan Haidar.
