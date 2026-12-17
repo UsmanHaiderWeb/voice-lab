@@ -1,0 +1,10 @@
+ref: refs/af_heart.wav
+seed: 41
+full: yes
+gap: 0.12
+beat: 0.3
+[sad] And it stings. Because that one was yours.
+|
+[serious] And if it fails?
+[confident] Good. Now you know something nobody else knows.
+[hype] Fail fast. Learn faster. Go again!
