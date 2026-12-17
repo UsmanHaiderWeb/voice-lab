@@ -1,0 +1,29 @@
+ref: refs/af_heart.wav
+seed: 21
+full: yes
+gap: 0.1
+beat: 0.3
+[urgent] Wait. Don't scroll yet.
+[hype] Everything in this reel is code.
+|
+[serious] The voice you're hearing? Nobody recorded it.
+[calm] No mic. No studio. No voice actor.
+[confident] It was written. Line by line. Emotion by emotion.
+|
+[hype] The beat? Code.
+[hype exaggeration=1.25] Every boom! Every hit! Every whoosh!
+[urgent] Every word on this screen lands exactly when I say it.
+|
+[sad] No After Effects. No timeline. No stock footage.
+[serious] Just a text file. And a browser.
+|
+[hype exaggeration=1.3] Watch this!
+[confident] One idea in. A finished reel out.
+|
+[calm] So next time you think motion takes a whole team...
+[confident] It takes one person. And a keyboard.
+|
+[hype] Follow for more!
+[hype] Stop. Look at this.
+[urgent] Nothing here was filmed.
+[confident] Made in code. Start to finish.
