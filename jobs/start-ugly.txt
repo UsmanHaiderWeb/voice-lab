@@ -1,0 +1,28 @@
+ref: refs/af_heart.wav
+seed: 21
+full: yes
+gap: 0.12
+beat: 0.3
+[hype] Stop scrolling. This one's for you.
+[urgent] You've got an idea. You've had it for months.
+[serious] And every single morning, you tell yourself the same thing. Not yet.
+|
+[calm] Not ready. Not good enough. Not the right time.
+[sad] So the idea waits. Quietly. In a folder nobody opens.
+[sad] Then one day, you see it. Built. By someone else.
+|
+[serious] Here's the part nobody tells you.
+[confident] Ready is not a feeling. Ready is a decision.
+[whisper] And you can make it right now.
+|
+[hype] So start ugly!
+[hype] Start small. Start scared. Just start!
+[urgent] Write the first line. Ship the first version. Break it. Fix it. Ship it again!
+|
+[confident] Ten messy drafts beat one perfect plan.
+[confident] Momentum beats talent. Every single time.
+[serious] The people you admire? They started before they were ready too.
+|
+[hype] Your idea doesn't need permission. It needs you. Today!
+|
+[confident] Built by Usman Haider.
