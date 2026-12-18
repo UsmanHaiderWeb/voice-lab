@@ -1,0 +1,21 @@
+ref: refs/bm_george.wav
+seed: 29
+full: yes
+gap: 0.35
+beat: 0.4
+[serious cfg_weight=0.4] September fifth, nineteen seventy-seven.
+[calm cfg_weight=0.4] A probe lighter than a small car leaves Earth. It will never come back.
+[confident cfg_weight=0.4] Jupiter in seventy-nine. Saturn, a year later.
+[calm cfg_weight=0.4] In nineteen ninety, it turns around for one last photo of home.
+[sad cfg_weight=0.4] Earth is a pale blue dot. Less than a pixel.
+[serious cfg_weight=0.4] In November twenty twenty-six, it became the first machine a full light-day away.
+[calm cfg_weight=0.4] A signal from Earth now takes a whole day to reach it.
+[confident cfg_weight=0.4] Voyager One. Forty-nine years. Still talking.
+[serious cfg_weight=0.4] September fifth, nineteen seventy-seven.
+[calm cfg_weight=0.4] A probe lighter than a small car leaves Earth. It will never come back.
+[confident cfg_weight=0.4] Jupiter in seventy-nine. Saturn, a year later.
+[calm cfg_weight=0.4] In nineteen ninety, it turns around for one last photo of home.
+[sad cfg_weight=0.4] Earth is a pale blue dot. Less than a pixel.
+[serious cfg_weight=0.4] In November twenty twenty-six, it became the first machine a full light-day away.
+[calm cfg_weight=0.4] A signal from Earth now takes a whole day to reach it.
+[confident cfg_weight=0.4] Voyager One. Forty-nine years. Still talking.
