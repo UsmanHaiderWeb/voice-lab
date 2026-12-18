@@ -1,0 +1,17 @@
+ref: refs/af_heart.wav
+seed: 64
+full: yes
+gap: 0.2
+beat: 0.3
+[confident cfg_weight=0.35] Day one of my saving money era.
+[whisper cfg_weight=0.35] And then... Loops dropped these.
+[hype cfg_weight=0.35] Midnight. Beach. Street.
+[calm cfg_weight=0.35] So light, you'll forget you're wearing them.
+[hype cfg_weight=0.35] Friday, ten a.m. Set the reminder.
+[confident cfg_weight=0.35] Loops zero one. Saving money era... over.
+[confident cfg_weight=0.35] Day one of my saving money era.
+[whisper cfg_weight=0.35] And then... Loops dropped these.
+[hype cfg_weight=0.35] Midnight. Beach. Street.
+[calm cfg_weight=0.35] So light, you'll forget you're wearing them.
+[hype cfg_weight=0.35] Friday, ten a.m. Set the reminder.
+[confident cfg_weight=0.35] Loops zero one. Saving money era... over.
