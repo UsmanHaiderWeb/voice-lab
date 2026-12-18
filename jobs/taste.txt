@@ -1,0 +1,17 @@
+ref: refs/af_heart.wav
+seed: 31
+full: yes
+gap: 0.2
+beat: 0.45
+[calm] Everyone is chasing better tools.
+[serious] But tools were never the point.
+|
+[confident] It is how you see.
+[calm] What you notice. And what you leave out.
+|
+[confident] Taste is the one skill nobody can download.
+[calm] So train your eye.
+[confident] Everyone is chasing better tools.
+[serious] But tools were never the point.
+[calm] It is how you see.
+[confident] Taste is the one skill nobody can download.
