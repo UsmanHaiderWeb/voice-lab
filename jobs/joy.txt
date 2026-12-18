@@ -1,0 +1,15 @@
+ref: refs/af_heart.wav
+seed: 77
+full: yes
+gap: 0.12
+beat: 0.3
+[sad cfg_weight=0.35] Sadness and happiness are not enemies.
+[calm cfg_weight=0.35] One teaches you what the other is worth.
+[sad cfg_weight=0.35] The quiet nights. The heavy mornings.
+[calm cfg_weight=0.35] They carve the space where joy can live.
+[confident cfg_weight=0.35] So don't run from the dark. It's making room for the light.
+[sad cfg_weight=0.35] Sadness and happiness are not enemies.
+[calm cfg_weight=0.35] One teaches you what the other is worth.
+[sad cfg_weight=0.35] The quiet nights. The heavy mornings.
+[calm cfg_weight=0.35] They carve the space where joy can live.
+[confident cfg_weight=0.35] So don't run from the dark. It's making room for the light.
