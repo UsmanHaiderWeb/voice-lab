@@ -1,0 +1,15 @@
+ref: refs/am_michael.wav
+seed: 17
+full: yes
+gap: 0.3
+beat: 0.4
+[calm cfg_weight=0.4] Every second,
+[calm cfg_weight=0.4] two hundred and twelve parts have to agree.
+[confident cfg_weight=0.4] Sapphire on top. Steel all around.
+[confident cfg_weight=0.4] Forty-two hours of power, wound by the way you move.
+[calm cfg_weight=0.4] Ostra. Time, kept quietly.
+[calm cfg_weight=0.4] Every second,
+[calm cfg_weight=0.4] two hundred and twelve parts have to agree.
+[confident cfg_weight=0.4] Sapphire on top. Steel all around.
+[confident cfg_weight=0.4] Forty-two hours of power, wound by the way you move.
+[calm cfg_weight=0.4] Ostra. Time, kept quietly.
