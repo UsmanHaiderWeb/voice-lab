@@ -1,0 +1,18 @@
+ref: refs/af_heart.wav
+seed: 91
+full: yes
+gap: 0.2
+beat: 0.4
+[serious cfg_weight=0.4] You get about four thousand weeks.
+[calm cfg_weight=0.4] If you're twenty-five, thirteen hundred are already gone.
+[serious cfg_weight=0.4] Sleep takes a third of what's left.
+[serious cfg_weight=0.4] Work takes about four hundred and fifty more.
+[serious cfg_weight=0.4] Your phone, four hours a day, takes almost five hundred.
+[sad cfg_weight=0.4] That leaves roughly a thousand weeks that are truly yours.
+[confident cfg_weight=0.4] This is one of them. Spend it like it counts.
+[serious cfg_weight=0.4] You get about four thousand weeks.
+[calm cfg_weight=0.4] If you're twenty-five, thirteen hundred are already gone.
+[serious cfg_weight=0.4] Work takes about four hundred and fifty more.
+[serious cfg_weight=0.4] Your phone, four hours a day, takes almost five hundred.
+[sad cfg_weight=0.4] That leaves roughly a thousand weeks that are truly yours.
+[confident cfg_weight=0.4] This is one of them. Spend it like it counts.
