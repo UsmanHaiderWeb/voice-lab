@@ -1,0 +1,7 @@
+ref: refs/af_heart.wav
+seed: 71
+full: no
+[whisper cfg_weight=0.35] And then... Loops just dropped these.
+[calm cfg_weight=0.35] And then... Loops just dropped these.
+[whisper cfg_weight=0.4] And then... Loops just dropped these.
+[calm cfg_weight=0.4] And then... Loops just dropped these.
