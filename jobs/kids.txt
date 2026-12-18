@@ -1,0 +1,21 @@
+ref: refs/af_bella.wav
+seed: 7
+full: yes
+gap: 0.4
+beat: 0.4
+[calm cfg_weight=0.4] Deep in the forest lived a tiny firefly named Tiko.
+[sad cfg_weight=0.4] His light was the smallest of all.
+[serious cfg_weight=0.4] One night, the moon hid behind the clouds, and everything went dark.
+[sad cfg_weight=0.4] A little owl was lost, and very scared.
+[confident cfg_weight=0.4] So Tiko took a deep breath, and glowed as bright as he could.
+[hype cfg_weight=0.4] One by one, the other fireflies joined him!
+[calm cfg_weight=0.4] And together, they lit the way home.
+[calm cfg_weight=0.4] Even the smallest light can help someone find their way.
+[calm cfg_weight=0.4] Deep in the forest lived a tiny firefly named Tiko.
+[sad cfg_weight=0.4] His light was the smallest of all.
+[serious cfg_weight=0.4] One night, the moon hid behind the clouds, and everything went dark.
+[sad cfg_weight=0.4] A little owl was lost, and very scared.
+[confident cfg_weight=0.4] So Tiko took a deep breath, and glowed as bright as he could.
+[hype cfg_weight=0.4] One by one, the other fireflies joined him!
+[calm cfg_weight=0.4] And together, they lit the way home.
+[calm cfg_weight=0.4] Even the smallest light can help someone find their way.
