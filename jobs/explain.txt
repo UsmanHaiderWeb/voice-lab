@@ -1,0 +1,19 @@
+ref: refs/af_heart.wav
+seed: 53
+full: yes
+gap: 0.25
+beat: 0.4
+[hype cfg_weight=0.4] How do headphones delete noise?
+[calm cfg_weight=0.4] Sound is a wave of pressure, moving through the air.
+[calm cfg_weight=0.4] A tiny microphone hears the noise before you do.
+[confident cfg_weight=0.4] A chip builds the exact opposite wave.
+[serious cfg_weight=0.4] Peak meets trough,
+[whisper cfg_weight=0.4] and the two cancel out.
+[confident cfg_weight=0.4] Thousands of times a second. That's what quiet sounds like.
+[hype cfg_weight=0.4] How do headphones delete noise?
+[calm cfg_weight=0.4] Sound is a wave of pressure, moving through the air.
+[calm cfg_weight=0.4] A tiny microphone hears the noise before you do.
+[confident cfg_weight=0.4] A chip builds the exact opposite wave.
+[serious cfg_weight=0.4] Peak meets trough,
+[whisper cfg_weight=0.4] and the two cancel out.
+[confident cfg_weight=0.4] Thousands of times a second. That's what quiet sounds like.
