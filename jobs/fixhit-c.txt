@@ -1,0 +1,6 @@
+ref: refs/af_heart.wav
+seed: 303
+full: yes
+gap: 0.1
+beat: 0.3
+[hype] Every boom! Every hit! Every whoosh!
