@@ -1,0 +1,17 @@
+ref: refs/af_heart.wav
+seed: 61
+full: yes
+gap: 0.2
+beat: 0.3
+[confident cfg_weight=0.35] POV: you promised yourself, no more shoes.
+[whisper cfg_weight=0.35] Then these dropped.
+[hype cfg_weight=0.35] Midnight. Beach. Street.
+[confident cfg_weight=0.35] Lighter than your excuses.
+[hype cfg_weight=0.35] Friday. Ten a.m. Don't be late.
+[confident cfg_weight=0.35] Loops. Main character shoes.
+[confident cfg_weight=0.35] POV: you promised yourself, no more shoes.
+[whisper cfg_weight=0.35] Then these dropped.
+[hype cfg_weight=0.35] Midnight. Beach. Street.
+[confident cfg_weight=0.35] Lighter than your excuses.
+[hype cfg_weight=0.35] Friday. Ten a.m. Don't be late.
+[confident cfg_weight=0.35] Loops. Main character shoes.
