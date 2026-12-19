@@ -1,0 +1,5 @@
+ref: refs/am_puck.wav, refs/af_jessica.wav, refs/bm_lewis.wav
+seed: 41
+words: no
+[hype] A mango ghost! A mango ghost! Run for your lives!
+[hype exaggeration=0.9] Clue time? Shoe time! Who wants a shoe?

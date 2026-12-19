@@ -1,0 +1,5 @@
+ref: refs/am_puck.wav, refs/am_echo.wav, none
+seed: 21
+words: no
+[hype] Beep beep! Another mystery? Hop in, team! Tuk-Tuk Detectives, roll out!
+[urgent] Hold on tight, it's a bumpy road! Whoaaa!

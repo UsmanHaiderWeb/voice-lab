@@ -1,0 +1,5 @@
+ref: refs/bf_lily.wav, refs/af_nova.wav, refs/af_jessica.wav
+seed: 31
+words: no
+[confident] Wait. Footprints. Tiny ones. And look, a trail of seeds. Clue time!
+[calm] Nobody is a thief yet. First, we ask why.

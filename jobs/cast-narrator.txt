@@ -1,0 +1,5 @@
+ref: refs/bf_emma.wav, refs/bm_fable.wav, refs/af_heart.wav
+seed: 11
+words: no
+[calm] In a busy little town by the river, the sun was waking up, and so was the bazaar.
+[serious] But every single morning, the mango seller's basket was... empty.
