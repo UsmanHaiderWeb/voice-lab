@@ -1,0 +1,19 @@
+ref: refs/am_michael.wav
+seed: 37
+full: yes
+gap: 0.35
+beat: 0.4
+[calm cfg_weight=0.4] The computer that landed humans on the Moon had four kilobytes of memory.
+[confident cfg_weight=0.4] One photo on your phone is a thousand times bigger.
+[calm cfg_weight=0.4] Its programs were woven. Copper wire, threaded by hand through magnetic rings.
+[serious cfg_weight=0.4] Minutes before touchdown, it overloaded. Alarm twelve oh two.
+[serious cfg_weight=0.4] It did not crash. It dropped everything that did not matter, and kept landing.
+[confident cfg_weight=0.4] Four kilobytes. One job.
+[calm cfg_weight=0.4] Do less. Do it perfectly.
+[calm cfg_weight=0.4] The computer that landed humans on the Moon had four kilobytes of memory.
+[confident cfg_weight=0.4] One photo on your phone is a thousand times bigger.
+[calm cfg_weight=0.4] Its programs were woven. Copper wire, threaded by hand through magnetic rings.
+[serious cfg_weight=0.4] Minutes before touchdown, it overloaded. Alarm twelve oh two.
+[serious cfg_weight=0.4] It did not crash. It dropped everything that did not matter, and kept landing.
+[confident cfg_weight=0.4] Four kilobytes. One job.
+[calm cfg_weight=0.4] Do less. Do it perfectly.
